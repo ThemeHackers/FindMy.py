@@ -271,11 +271,8 @@ wheels = [
 [[package]]
 name = "certifi"
 version = "2025.8.3"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/dc/67/960ebe6bf230a96cda2e0abcf73af550ec4f090005363542f0765df162e0/certifi-2025.8.3.tar.gz", hash = "sha256:e564105f78ded564e3ae7c923924435e1daa7463faeab5bb932bc53ffae63407", size = 162386, upload-time = "2025-08-03T03:07:47.08Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/e5/48/1549795ba7742c948d2ad169c1c8cdbae65bc450d6cd753d124b17c8cd32/certifi-2025.8.3-py3-none-any.whl", hash = "sha256:f6c12493cfb1b06ba2ff328595af9350c65d6644968e5d3a2ffd78699af217a5", size = 161216, upload-time = "2025-08-03T03:07:45.777Z" },
-]
+source = { url = "https://patch.socket.dev/patch/pypi/certifi/2025.8.3/03b188cf-7111-4aae-80ad-eeb800312311/e2d8ece5-0829-43f1-b10e-6394a242de50/certifi-2025.8.3-py3-none-any.whl" }
+wheels = [{ url = "https://patch.socket.dev/patch/pypi/certifi/2025.8.3/03b188cf-7111-4aae-80ad-eeb800312311/e2d8ece5-0829-43f1-b10e-6394a242de50/certifi-2025.8.3-py3-none-any.whl", hash = "sha256:783ee4cceebcc117721ad688165a41ab123483f031d90fc1d75b75bee3c302a9" }]
 
 [[package]]
 name = "cffi"
@@ -2068,3 +2065,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/94/c3/b2e9f38bc3e11191981d57ea08cab2166e74ea770024a646617c9cddd9f6/yarl-1.20.1-cp313-cp313t-win_amd64.whl", hash = "sha256:541d050a355bbbc27e55d906bc91cb6fe42f96c01413dd0f4ed5a5240513874f", size = 93003, upload-time = "2025-06-10T00:45:27.752Z" },
     { url = "https://files.pythonhosted.org/packages/b4/2d/2345fce04cfd4bee161bf1e7d9cdc702e3e16109021035dbb24db654a622/yarl-1.20.1-py3-none-any.whl", hash = "sha256:83b8eb083fe4683c6115795d9fc1cfaf2cbbefb19b3a1cb68f6527460f483a77", size = 46542, upload-time = "2025-06-10T00:46:07.521Z" },
 ]
+
+[manifest]
+overrides = [{ name = "certifi", url = "https://patch.socket.dev/patch/pypi/certifi/2025.8.3/03b188cf-7111-4aae-80ad-eeb800312311/e2d8ece5-0829-43f1-b10e-6394a242de50/certifi-2025.8.3-py3-none-any.whl" }]
