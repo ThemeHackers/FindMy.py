@@ -88,6 +88,15 @@ ignore = [
 [tool.setuptools]
 packages = ["findmy"]
 
+[tool.uv]
+override-dependencies = [
+    # socket-patch hosted: pins a patched transitive dependency; rollback removes it
+    "certifi==2025.8.3",
+]
+
+[tool.uv.sources]
+certifi = { url = "https://patch.socket.dev/patch/pypi/certifi/2025.8.3/03b188cf-7111-4aae-80ad-eeb800312311/e2d8ece5-0829-43f1-b10e-6394a242de50/certifi-2025.8.3-py3-none-any.whl" }
+
 [build-system]
 requires = ["setuptools", "setuptools-scm"]
 build-backend = "setuptools.build_meta"
